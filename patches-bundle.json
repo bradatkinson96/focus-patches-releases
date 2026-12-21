@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T20:52:53",
-  "description": "## [1.14.2](https://github.com/bradatkinson96/focus-patches/compare/v1.14.1...v1.14.2) (2026-12-14)",
-  "download_url": "https://github.com/bradatkinson96/focus-patches-releases/releases/download/v1.14.2/patches-1.14.2.mpp",
+  "created_at": "2026-12-21T19:09:32",
+  "description": "## [1.14.3](https://github.com/bradatkinson96/focus-patches/compare/v1.14.2...v1.14.3) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* skip filtering on watch page to prevent UI loading failures ([588573d](https://github.com/bradatkinson96/focus-patches/commit/588573d543e5f71c2bd9df641d79048021744f48))",
+  "download_url": "https://github.com/bradatkinson96/focus-patches-releases/releases/download/v1.14.3/patches-1.14.3.mpp",
   "signature_download_url": "",
-  "version": "1.14.2"
+  "version": "1.14.3"
 }
